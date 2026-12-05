@@ -14,14 +14,14 @@ x install release-it
 
 ## Code insight
 
-Total: **13,216** lines of code across **72** files in the top 5 languages.
+Total: **13,659** lines of code across **90** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 8,386 | 129 | 1,355 | 57 |
-| Yaml | 3,940 | 0 | 1,165 | 2 |
-| Json | 678 | 0 | 0 | 9 |
-| TypeScript | 137 | 70 | 81 | 3 |
+| JavaScript | 8,437 | 133 | 1,361 | 58 |
+| Yaml | 3,607 | 0 | 1,054 | 2 |
+| TypeScript | 851 | 72 | 186 | 19 |
+| Json | 689 | 0 | 0 | 10 |
 | Sh | 38 | 15 | 12 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,26 +42,34 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `21.1.3` (2026-11-22)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 9,085 · **Forks**: 580 · **Open issues**: 829 · **Contributors**: 142
+- **Stars**: 9,086 · **Forks**: 580 · **Open issues**: 829 · **Contributors**: 142
 
 ## Totals (cumulative)
 
-- **Releases**: 417 · **Merged PRs**: 224 · **Open PRs**: 5 · **Closed issues**: 827 · **Open issues**: 2 · **Commits**: 2082
+- **Releases**: 417 · **Merged PRs**: 225 · **Open PRs**: 4 · **Closed issues**: 827 · **Open issues**: 2 · **Commits**: 2085
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 2 | 0 | 0 | 2 | 8 |
-| last60d | 2026-10-05 | 3 | 4 | 4 | 4 | 2 | 19 |
-| 90d | 2026-09-05 | 5 | 5 | 4 | 6 | 2 | 30 |
-| last180d | 2026-06-07 | 9 | 13 | 5 | 15 | 2 | 58 |
-| 360d | 2025-12-09 | 21 | 23 | 5 | 34 | 2 | 124 |
-| last720d | 2024-12-14 | 40 | 45 | 5 | 82 | 2 | 223 |
+| 30d | 2026-11-05 | 1 | 1 | 0 | 0 | 2 | 11 |
+| last60d | 2026-10-06 | 3 | 4 | 4 | 4 | 2 | 22 |
+| 90d | 2026-09-06 | 5 | 5 | 4 | 6 | 2 | 33 |
+| last180d | 2026-06-08 | 9 | 14 | 4 | 15 | 2 | 61 |
+| 360d | 2025-12-10 | 21 | 24 | 4 | 34 | 2 | 127 |
+| last720d | 2024-12-15 | 40 | 46 | 4 | 82 | 2 | 226 |
+
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/release-it). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.1.3` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +80,4 @@ Install metadata for release-it lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:01:38Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:56:43Z._
