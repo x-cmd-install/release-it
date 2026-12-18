@@ -14,11 +14,11 @@ x install release-it
 
 ## Code insight
 
-Total: **13,878** lines of code across **90** files in the top 5 languages.
+Total: **13,880** lines of code across **90** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 8,645 | 131 | 1,387 | 58 |
+| JavaScript | 8,647 | 131 | 1,387 | 58 |
 | Yaml | 3,618 | 0 | 1,056 | 2 |
 | TypeScript | 851 | 72 | 186 | 19 |
 | Json | 689 | 0 | 0 | 10 |
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,086 · **Forks**: 579 · **Open issues**: 829 · **Contributors**: 142
+- **Stars**: 9,087 · **Forks**: 579 · **Open issues**: 829 · **Contributors**: 142
 
 ## Totals (cumulative)
 
-- **Releases**: 419 · **Merged PRs**: 225 · **Open PRs**: 4 · **Closed issues**: 829 · **Open issues**: 0 · **Commits**: 2092
+- **Releases**: 419 · **Merged PRs**: 225 · **Open PRs**: 4 · **Closed issues**: 829 · **Open issues**: 0 · **Commits**: 2093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 1 | 0 | 2 | 0 | 17 |
-| last60d | 2026-10-18 | 4 | 3 | 4 | 4 | 0 | 24 |
-| 90d | 2026-09-18 | 5 | 5 | 4 | 8 | 0 | 29 |
-| last180d | 2026-06-20 | 11 | 14 | 4 | 16 | 0 | 68 |
-| 360d | 2025-12-22 | 22 | 23 | 4 | 33 | 0 | 115 |
-| last720d | 2024-12-27 | 40 | 45 | 4 | 80 | 0 | 226 |
+| 30d | 2026-11-18 | 3 | 1 | 0 | 2 | 0 | 18 |
+| last60d | 2026-10-19 | 4 | 3 | 4 | 4 | 0 | 25 |
+| 90d | 2026-09-19 | 5 | 5 | 4 | 8 | 0 | 30 |
+| last180d | 2026-06-21 | 11 | 14 | 4 | 16 | 0 | 69 |
+| 360d | 2025-12-23 | 22 | 23 | 4 | 33 | 0 | 116 |
+| last720d | 2024-12-28 | 40 | 45 | 4 | 80 | 0 | 227 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for release-it lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:31:24Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:24:07Z._
