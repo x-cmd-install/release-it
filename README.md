@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `21.3.0` (2026-12-16)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
@@ -56,12 +56,20 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 1 | 0 | 2 | 0 | 18 |
-| last60d | 2026-10-19 | 4 | 3 | 4 | 4 | 0 | 25 |
-| 90d | 2026-09-19 | 5 | 5 | 4 | 8 | 0 | 30 |
-| last180d | 2026-06-21 | 11 | 14 | 4 | 16 | 0 | 69 |
-| 360d | 2025-12-23 | 22 | 23 | 4 | 33 | 0 | 116 |
-| last720d | 2024-12-28 | 40 | 45 | 4 | 80 | 0 | 227 |
+| 30d | 2026-11-19 | 3 | 0 | 0 | 2 | 0 | 18 |
+| last60d | 2026-10-20 | 4 | 3 | 4 | 4 | 0 | 25 |
+| 90d | 2026-09-20 | 5 | 5 | 4 | 8 | 0 | 30 |
+| last180d | 2026-06-22 | 11 | 14 | 4 | 16 | 0 | 69 |
+| 360d | 2025-12-24 | 21 | 23 | 4 | 33 | 0 | 116 |
+| last720d | 2024-12-29 | 40 | 45 | 4 | 80 | 0 | 227 |
+
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/release-it). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +80,4 @@ Install metadata for release-it lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:24:07Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:13:05Z._
