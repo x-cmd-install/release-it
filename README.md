@@ -46,30 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,087 · **Forks**: 579 · **Open issues**: 829 · **Contributors**: 142
+- **Stars**: 9,088 · **Forks**: 580 · **Open issues**: 829 · **Contributors**: 142
 
 ## Totals (cumulative)
 
-- **Releases**: 419 · **Merged PRs**: 225 · **Open PRs**: 4 · **Closed issues**: 829 · **Open issues**: 0 · **Commits**: 2093
+- **Releases**: 419 · **Merged PRs**: 225 · **Open PRs**: 5 · **Closed issues**: 829 · **Open issues**: 0 · **Commits**: 2093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 0 | 0 | 2 | 0 | 18 |
-| last60d | 2026-10-20 | 4 | 3 | 4 | 4 | 0 | 25 |
-| 90d | 2026-09-20 | 5 | 5 | 4 | 8 | 0 | 30 |
-| last180d | 2026-06-22 | 11 | 14 | 4 | 16 | 0 | 69 |
-| 360d | 2025-12-24 | 21 | 23 | 4 | 33 | 0 | 116 |
-| last720d | 2024-12-29 | 40 | 45 | 4 | 80 | 0 | 227 |
-
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/release-it). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `21.3.0` | ✅ latest |
+| 30d | 2026-11-20 | 3 | 0 | 1 | 2 | 0 | 18 |
+| last60d | 2026-10-21 | 4 | 3 | 5 | 4 | 0 | 25 |
+| 90d | 2026-09-21 | 5 | 5 | 5 | 8 | 0 | 30 |
+| last180d | 2026-06-23 | 11 | 14 | 5 | 15 | 0 | 69 |
+| 360d | 2025-12-25 | 20 | 23 | 5 | 33 | 0 | 116 |
+| last720d | 2024-12-30 | 40 | 45 | 5 | 80 | 0 | 227 |
 
 ## Improve this data
 
@@ -80,4 +72,4 @@ Install metadata for release-it lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:13:05Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:01:28Z._
