@@ -43,7 +43,7 @@
   "body": "* Render GitHub release notes of an existing tag from the previous tag (64a95e270d298e1a1cb220b41a110513d8db1c45)\n* Check with a dry run that git push will succeed before releasing (2d9af873143e93083b5572dbfb33b0057dbecb4e)\n* Comment on GitHub issues closed by merged pull requests (60cb8e78a6fd38ab5c940f7310e01307c7e82c42)\n* Link to staged npm packages in the release summary (9b5b97417ba23b7c044f45447da74ff1c6291027)\n* Add AI policy (d6472c805929e3b307e372783701eac54f71d92e)",
   "reactions": {
     "url": "https://api.github.com/repos/release-it/release-it/releases/484579015/reactions",
-    "total_count": 2,
+    "total_count": 3,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
@@ -51,6 +51,6 @@
     "confused": 0,
     "heart": 2,
     "rocket": 0,
-    "eyes": 0
+    "eyes": 1
   }
 }
