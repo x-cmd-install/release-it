@@ -7,7 +7,7 @@ about:
   latestVersion: "21.3.0"
   latestRelease: "21.3.0"
   latestPrerelease: "20.0.0-1"
-  collectedAt: 2027-01-01T06:55:23Z
+  collectedAt: 2027-01-02T06:16:07Z
 timeline:
   created: 2014-01-15
   lastCommit: 2026-12-18
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 9099
   watcher: 31
-  fork: 579
+  fork: 580
   release: 419
   contributor: 142
-  pullRequest: 499
+  pullRequest: 500
   issue: 830
 language:
   JavaScript: 361062
@@ -30,63 +30,63 @@ language:
 totalBytes: 380843
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 0
-    openPR: 2
+    openPR: 3
     closedIssue: 0
     openIssue: 1
     commit: 11
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 3
     mergedPR: 3
-    openPR: 6
+    openPR: 7
     closedIssue: 2
     openIssue: 1
     commit: 19
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 5
     mergedPR: 4
-    openPR: 6
-    closedIssue: 7
+    openPR: 7
+    closedIssue: 6
     openIssue: 1
     commit: 30
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 10
-    mergedPR: 13
-    openPR: 6
+    mergedPR: 12
+    openPR: 7
     closedIssue: 14
     openIssue: 1
     commit: 67
   last360d:
-    since: 2026-01-06
-    release: 19
+    since: 2026-01-07
+    release: 18
     mergedPR: 23
-    openPR: 6
+    openPR: 7
     closedIssue: 33
     openIssue: 1
     commit: 110
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 37
     mergedPR: 45
-    openPR: 6
-    closedIssue: 79
+    openPR: 7
+    closedIssue: 78
     openIssue: 1
     commit: 214
 total:
   release: 419
   mergedPR: 225
-  openPR: 6
+  openPR: 7
   closedIssue: 829
   openIssue: 1
   commit: 2093
 ---
 path: /home/runner/.x-repo/github.com/release-it/release-it
-collectedAt: 2027-01-01T06:55:25Z
+collectedAt: 2027-01-02T06:16:08Z
 loc:
   JavaScript:
     code: 8647
